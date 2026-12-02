@@ -1,88 +1,160 @@
-# 💼 Emploivista – HR & Recruitment Services Website
 
-**Website:** https://emploivista.ca  
-**Technology:** WordPress + Elementor
+<div align="left">
 
----
+  <h1>Emploivista - HR and Recruitment Service Website</h1>
 
-## 📌 Project Overview
+  <p>
+    <a href="https://emploivista.ca" target="_blank">🌐 Visit Website</a>
+  </p>
 
-**Emploivista** is a professional HR and recruitment services website designed to help **Small & Midsize Enterprises (SMEs)** find the right talent at the right time.  
-The website focuses on clearly communicating service offerings, building trust with businesses, and encouraging enquiries through a clean and professional user experience.
+  <img src="https://img.shields.io/badge/Platform-WordPress-blue?style=flat-square" alt="WordPress">
+  <img src="https://img.shields.io/badge/Page%20Builder-Elementor-purple?style=flat-square" alt="Elementor">
+  <img src="https://img.shields.io/badge/Industry-HR%20%26%20Recruitment-green?style=flat-square" alt="HR & Recruitment">
 
-The primary goal was to present Emploivista’s human-centric approach while maintaining clarity, credibility, and ease of navigation.
 
----
+  <p><strong>Technology:</strong> WordPress + Elementor</p>
 
-## 🎯 Project Goals
+</div>
 
-- Clearly present HR and recruitment services  
-- Build trust with SMEs through professional design and messaging  
-- Encourage consultation and service enquiries  
-- Deliver a clean, modern, and easy-to-manage WordPress solution  
+<hr>
 
----
+<h2>📌 About</h2>
 
-## 🚀 Key Features & Custom Development
+<p>
+  Emploivista is a website that provides HR and recruitment services for Small and Midsize Enterprises (SMEs). It focuses on conveying information in a clear, trustworthy manner and is aimed at stimulating SMEs to engage with and enquire about its services.
+</p>
 
-### 🧑‍💼 Service-Focused Content Structure
-- Clear presentation of HR and recruitment services  
-- Structured sections explaining value and process  
-- Content designed to speak directly to SME needs  
+<p>
+  Its key aims were to effectively convey the human element to services provided, as well as to ensure information was both clear and easily navigable.
+</p>
 
-### 📩 Lead Generation & Contact Flow
-- Elementor-based enquiry and contact forms  
-- Strategic call-to-action placement  
-- Conversion-focused layouts for consultation requests  
+<hr>
 
-### 🎨 Custom Elementor Design
-- Fully custom layouts built using Elementor  
-- Clean, corporate-friendly visual style  
-- Balanced use of imagery, typography, and whitespace  
+<h2>🎯 Objectives</h2>
 
-### 📱 Responsive & Performance-Optimised
-- Fully responsive across desktop, tablet, and mobile  
-- Optimised images for fast load times  
-- Smooth navigation for an improved user experience  
+<ul>
+  <li>Convey HR and recruitment services</li>
+  <li>Establish a trustworthy image for SMEs via an expertly designed and worded website</li>
+  <li>Stimulate engagement and service enquires</li>
+  <li>Provide a simple, contemporary and easily managed WordPress site</li>
+</ul>
 
----
+<hr>
 
-## 🏢 Business & Brand Context
+<h2>⚙️ Key Features and Bespoke Development</h2>
 
-Emploivista supports **Canadian SMEs** by providing tailored HR and recruitment solutions focused on long-term business success.
+<h3>📋 Informational</h3>
 
-The platform reflects:
-- Professionalism and trust  
-- Human-centric recruitment values  
-- Clear communication and transparency  
-- A service-driven business approach  
+<ul>
+  <li>Visually display HR and recruitment services</li>
+  <li>Provide well organised information regarding benefits and methodology</li>
+  <li>Ensure information is relevant to SMEs</li>
+</ul>
 
-The website was designed to reinforce Emploivista’s role as a **reliable HR partner**, not just a staffing provider.
+<h3>📩 Engagement and Enquiry</h3>
 
----
+<ul>
+  <li>Enquiry and contact forms created using Elementor</li>
+  <li>Well positioned calls to action</li>
+  <li>Website pages which are optimised to stimulate consultation enquires</li>
+</ul>
 
-## 🧰 Technical Stack
+<h3>🎨 Bespoke Elementor Design</h3>
 
-- **CMS:** WordPress  
-- **Page Builder:** Elementor  
-- **Frontend:** HTML, CSS  
-- **Forms:** Elementor Forms  
-- **Performance:** Optimised for speed and mobile usability  
+<ul>
+  <li>Pages have been developed using the Elementor page builder</li>
+  <li>The visual theme is contemporary and appropriate for a business</li>
+  <li>Appropriate integration of visual, textual and negative space has been achieved</li>
+</ul>
 
----
+<h3>📱 Responsive and Optimised</h3>
 
-## 🎯 Outcome
+<ul>
+  <li>Suitably responsive for use on desktop, tablet and mobile devices</li>
+  <li>Images have been optimised for quick loading speeds</li>
+  <li>Navigation is intuitive to enhance user experience</li>
+</ul>
 
-The final website delivers:
+<hr>
 
-- Clear communication of HR and recruitment services  
-- Strong trust-building visual presentation  
-- Improved enquiry and lead generation flow  
-- Easy content management for the client  
-- A scalable foundation for future service expansion  
+<h2>🏢 Business and Brand Background</h2>
 
----
+<p>
+  Emploivista provides Canadian SMEs with bespoke HR and recruitment services with a view to enabling them to achieve ongoing business success.
+</p>
 
-👤 **Author**  
-Developed by **TechGiantInfo Private Limited**  
-For portfolio and demonstration purposes.
+<p>The website conveys:</p>
+
+<ul>
+  <li>Expertise and trustworthiness</li>
+  <li>Human values relating to recruitment</li>
+  <li>Good information sharing and openness</li>
+  <li>A service orientated business ethos</li>
+</ul>
+
+<p>
+  It was developed to further establish Emploivista as a dependable HR service business in addition to being a recruitment service business.
+</p>
+
+<hr>
+
+<h2>🛠️ Technical Specifications</h2>
+
+<table>
+  <tr>
+    <th>Technology</th>
+    <th>Details</th>
+  </tr>
+  <tr>
+    <td>CMS</td>
+    <td>WordPress</td>
+  </tr>
+  <tr>
+    <td>Page builder</td>
+    <td>Elementor</td>
+  </tr>
+  <tr>
+    <td>Coding</td>
+    <td>HTML, CSS</td>
+  </tr>
+  <tr>
+    <td>Form functionality</td>
+    <td>Elementor Forms</td>
+  </tr>
+  <tr>
+    <td>Speed and mobile device optimisation</td>
+    <td>achieved</td>
+  </tr>
+</table>
+
+<hr>
+
+<h2>🚀 Result</h2>
+
+<p>The website successfully:</p>
+
+<ul>
+  <li>Shares information regarding HR and recruitment services</li>
+  <li>Projects a trustworthy visual image</li>
+  <li>Enhances SME engagement and enquiry generation</li>
+  <li>Allows for simple client content management</li>
+  <li>Provides an adaptable base upon which to further develop services</li>
+</ul>
+
+<hr>
+
+<h2>👨‍💻 Designer</h2>
+
+<p><strong>TechGiantInfo Private Limited</strong></p>
+
+<p>
+  <em>For portfolio and exemplar purposes only.</em>
+</p>
+
+<div align="left">
+
+  <hr>
+
+  <a href="https://emploivista.ca" target="_blank">🌐 Visit Emploivista Website</a>
+
+</div>
